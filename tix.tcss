@@ -1,0 +1,76 @@
+Screen {
+  align: center middle;
+  margin: 0;
+}
+
+#project_search {
+  width: 100%;
+  margin: 0;
+  border: blank;
+  border-bottom: hidden;
+  background: #00000000
+}
+
+#project_list {
+  width: 100%;
+  height: auto;
+  margin: 0;
+  padding: 0;
+  border: hidden;
+  background: #00000000
+}
+
+Label {
+  padding: 1 2;
+}
+
+.container {
+  border: round $primary;
+  height: auto;
+  width: 33.33%;
+}
+
+.kanban-row {
+  height: auto;
+  width: 100%;
+}
+
+.kanban-col {
+  height: auto;
+  width: 1fr;
+  border: round $primary;
+}
+
+.ticket-container {
+  border: round $primary;
+  height: 100%;
+  width: 100%;
+  margin: 1 1;
+  padding: 1 1;
+}
+
+.ticket-header {
+  height: auto;
+  width: 100%;
+}
+
+.ticket-body {
+  height: auto;
+  width: 100%;
+}
+
+.text-bold {
+  text-style: bold;
+}
+
+.d-none {
+  display: none;
+}
+
+.w-33 {
+  width: 33.33%;
+}
+
+.w-50 {
+  width: 50%;
+}
